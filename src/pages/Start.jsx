@@ -4,10 +4,9 @@ import { useNavigate } from "react-router-dom";
 
 export default function Start() {
   const [formData, setFormData] = useState({
-    tripName: "Assam",
-    destinations: ["Assam"],
-    travelGoals:
-      "Explore the lush greenery, enjoy backwaters, and experience Assam's culture and food.",
+    tripName: "",
+    destinations: [""],
+    travelGoals: "",
     days: 6,
     startDate: "2025-08-10",
     endDate: "2025-08-15",
